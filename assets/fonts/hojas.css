@@ -1,0 +1,7 @@
+/* خط الموقع: Hojas Sans للنص والواجهة، وHojas Serif Display للعناوين الكبيرة. الرخصة SIL OFL 1.1 (OFL.txt). */
+@font-face { font-family: "Hojas Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("HojasSans-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Hojas Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("HojasSans-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Hojas Sans"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("HojasSans-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Hojas Serif Display"; font-style: normal; font-weight: 500; font-display: swap; src: url("HojasSerifDisplay-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Hojas Serif Display"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("HojasSerifDisplay-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Hojas Serif Text"; font-style: normal; font-weight: 400; font-display: swap; src: url("HojasSerifText-Regular.woff2") format("woff2"); }

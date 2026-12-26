@@ -1,0 +1,29 @@
+/* الدليل (GUIDE.html) بنفس زجاج الموقع. ملفه مستقل وله ألوانه (وينطبع PDF)، فهنا نبدّلها بألوان glass.css ونرتّبه: فهرس ثابت على الجنب والأقسام ألواح. */
+:root { --display: "Hojas Serif Display", "Hojas Sans", "Segoe UI", Tahoma, serif; }
+@media screen {
+  :root { --font: "Hojas Sans", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif; --display: "Hojas Serif Display", "Hojas Sans", "Segoe UI", Tahoma, serif; }
+  :root:root, :root[data-theme="dark"], :root[data-theme="light"] { --ink2: var(--muted); --mute: var(--faint); --clay: var(--accent); --clay-ink: var(--accent-ink); --clay-soft: rgba(216, 58, 65, .2); --olive: var(--good); --olive-soft: rgba(110, 190, 130, .15); --code: var(--well); --serif: var(--display); --sans: var(--font); }
+  body { background: none; font-family: var(--font); font-size: 1rem; line-height: 1.8; }
+  .page { max-width: 1100px; padding: 14px 16px 56px; }
+  .cover { gap: 10px; margin: 0; padding: 26px 0 20px; border: 0; } .cover h1 { font-size: clamp(2rem, 1.3rem + 2.6vw, 2.9rem); letter-spacing: 0; } .cover h1 span { color: var(--accent-ink); } .lead { max-width: 74ch; font-size: 1.0313rem; } .cover .brand { font-size: .875rem; }
+  .meta { gap: 6px; color: var(--muted); } .meta > * { padding: 2px 12px; border: 1px solid var(--line); border-radius: var(--pill); background: var(--white); }
+  :is(.toc, .page > section, .tool, .tw, figure, .say, .note) { border: 1px solid var(--g-edge); background-color: var(--g-tint); background-image: var(--g-face); box-shadow: var(--g-lift); }
+  .toc { margin: 0 0 16px; padding: 14px 18px; border-radius: 22px; } .toc h4 { font: 700 .875rem/1.6 var(--display); } .toc li { padding: 0; } .toc a { display: flex; align-items: baseline; gap: 6px; min-height: 34px; padding: 4px 10px; border: 1px solid transparent; border-radius: 12px; font-size: .9063rem; line-height: 1.6; } .toc a:hover { background: var(--white); text-decoration: none; } .toc a.on { border-color: var(--g-edge); background: var(--g-pill); box-shadow: var(--g-lift-s); color: var(--ink); } .toc i { min-width: 22px; color: var(--muted); } .toc a.on i { color: inherit; }
+  .page > section, .page > section:first-of-type { margin-bottom: 14px; padding: 20px 22px 16px; border: 1px solid var(--g-edge); border-radius: 22px; scroll-margin-top: 92px; }
+  h2 { font-size: 1.5rem; } h3 { margin-top: 16px; } p { max-width: 80ch; } .kicker { color: var(--accent-ink); font: 700 .8125rem/1.6 var(--mono); }
+  /* لوح داخل لوح: أخف */
+  :is(.tool, .tw, figure, .say, .note) { border-color: var(--line); border-radius: 14px; background-image: none; background-color: var(--white); box-shadow: none; }
+  .say { border-inline-start: 3px solid var(--accent); background-color: var(--well); } .note { background-color: var(--olive-soft); } .warn { background-color: var(--clay-soft); } .tool h5 { font-size: 1rem; }
+  .steps { gap: 10px; } .steps > li::before { width: 34px; height: 34px; border: 1px solid var(--g-edge); border-radius: 11px; background: var(--g-pill); box-shadow: var(--g-lift-s); color: var(--ink); font: 700 .9375rem/1 var(--display); }
+  .legend i { border-radius: 8px; } .ui-bg { fill: rgba(127, 125, 135, .12); } .ui-numt { fill: #FFFFFF; } code, .cmd { border-radius: 7px; white-space: normal; overflow-wrap: anywhere; } kbd { background: var(--white); }
+  .page > footer { margin-top: 8px; border: 0; }
+  .site-header { top: 10px; }
+}
+@media screen and (min-width: 1000px) {
+  .page { display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 0 18px; align-items: start; }
+  .page > * { grid-column: 2; min-width: 0; } .page > .cover, .page > footer { grid-column: 1 / -1; }
+  .page > .toc { grid-column: 1; grid-row: 2 / span 60; position: sticky; top: 86px; max-height: calc(100dvh - 100px); margin: 0; padding: 14px 10px; overflow-y: auto; scrollbar-width: thin; } .toc h4 { margin-inline: 10px; } .toc ol { columns: 1; }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } .grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 640px) { .toc ol { columns: 2; column-gap: 6px; } .toc a { padding-inline: 6px; font-size: .8438rem; } .page > section, .page > section:first-of-type { padding: 16px 14px 12px; } }
+@media print { :root { --well: #ECE9DF; } }
