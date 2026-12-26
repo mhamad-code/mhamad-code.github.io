@@ -1,0 +1,84 @@
+{
+  "lessons": [
+    {
+      "slug": "what-is-hojas",
+      "title": "ما هو هوجاس ستوديو وما تحتاجه",
+      "summary": "تعريف سريع بالأداة، ووش تحتاجه قبل ما تبدأ: Claude Code والأدوات المجانية اللي يفحصها Claude ويتأكد منها.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "مبتدئ",
+      "date": "2026-12-26",
+      "file": "content/lessons/what-is-hojas.json"
+    },
+    {
+      "slug": "install",
+      "title": "التثبيت خطوة بخطوة",
+      "summary": "تثبيت هوجاس ستوديو عن طريق البلقن (الطريقة الموصى بها)، وتشغيل التحديث التلقائي، وفحص الأدوات مع Claude.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "مبتدئ",
+      "date": "2026-12-26",
+      "file": "content/lessons/install.json"
+    },
+    {
+      "slug": "first-video",
+      "title": "أول مقطع وصفحة الأسئلة",
+      "summary": "كيف تطلب أول مقطع من Claude، ووش تسوي في صفحة الأسئلة اللي تجاوب عليها قبل المونتاج.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "مبتدئ",
+      "date": "2026-12-26",
+      "file": "content/lessons/first-video.json"
+    },
+    {
+      "slug": "studio-tour",
+      "title": "جولة في الاستوديو والأدوات",
+      "summary": "تعرّف على واجهة الاستوديو وكل الأدوات: النص والكابشن والترجمة، كروت الشرح، الخلفيات والمؤثرات، والصوت.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "متوسط",
+      "date": "2026-12-26",
+      "file": "content/lessons/studio-tour.json"
+    },
+    {
+      "slug": "timeline",
+      "title": "التايم لاين والاختصارات والجوال",
+      "summary": "تحريك العناصر وقصها على التايم لاين، اختصارات الكيبورد، وفتح الاستوديو من الجوال.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "متوسط",
+      "date": "2026-12-26",
+      "file": "content/lessons/timeline.json"
+    },
+    {
+      "slug": "publish",
+      "title": "التصدير والنشر والعميل",
+      "summary": "تصدير المقطع، إرساله للجوال، حزمة النشر، مراجعة العميل، والنشر على تيك توك بموافقتك.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "متوسط",
+      "date": "2026-12-26",
+      "file": "content/lessons/publish.json"
+    },
+    {
+      "slug": "privacy-safety",
+      "title": "الخصوصية والأمان",
+      "summary": "وين تنحفظ ملفاتك، ووش يطلع من جهازك ووش ما يطلع، وكيف تشتغل الحسابات والصلاحيات.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "عام",
+      "date": "2026-12-26",
+      "file": "content/lessons/privacy-safety.json"
+    },
+    {
+      "slug": "troubleshooting",
+      "title": "مشاكل وحلولها والتحديث والإزالة",
+      "summary": "أشهر المشاكل وحلولها، وكيف تحدّث الأداة أو تزيلها وتنظّف ملفاتها.",
+      "project": "هوجاس ستوديو",
+      "projectSlug": "hojas-studio",
+      "level": "عام",
+      "date": "2026-12-26",
+      "file": "content/lessons/troubleshooting.json"
+    }
+  ]
+}

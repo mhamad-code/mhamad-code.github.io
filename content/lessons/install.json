@@ -1,0 +1,17 @@
+{
+  "slug": "install",
+  "title": "التثبيت خطوة بخطوة",
+  "summary": "تثبيت هوجاس ستوديو عن طريق البلقن (الطريقة الموصى بها)، وتشغيل التحديث التلقائي، وفحص الأدوات مع Claude.",
+  "project": "هوجاس ستوديو",
+  "projectSlug": "hojas-studio",
+  "level": "مبتدئ",
+  "date": "2026-12-26",
+  "file": "content/lessons/install.json",
+  "sections": [
+    {
+      "id": "install",
+      "title": "التثبيت خطوة بخطوة",
+      "html": "<p>الطريقة المنصوح فيها: <b>البلقن</b>. تثبّته مرة وحدة، وكل نسخة جديدة توصلك لحالها.</p>\n<ol>\n<li><b>ثبّت Claude Code وسجّل دخول</b><p>من الصفحة الرسمية. لو هو عندك من قبل تخطّ هذي الخطوة.</p></li>\n<li><b>أضف متجر Hojas</b><p>افتح Claude Code واكتب هذا الأمر واضغط Enter:</p><p dir=\"ltr\"><code>/plugin marketplace add rakaga66/hojas-studio</code></p></li>\n<li><b>ثبّت البلقن</b><p dir=\"ltr\"><code>/plugin install hojas-studio@hojas</code></p></li>\n<li><b>شغّل التحديث التلقائي (مرة وحدة)</b><p>اكتب <code>/plugin</code> ثم اختر <b>Marketplaces</b> ثم <b>hojas</b> ثم <b>Enable auto-update</b>. من بعدها كل نسخة جديدة تنزل لحالها، والمكتبة تنتقل لها أول ما تفتح Claude Code. مشاريعك وإعداداتك محفوظة في <code>~/.hojas-studio</code> والتحديث ما يلمسها.</p></li>\n<li><b>اقفل Claude Code وافتحه من جديد</b><p>عشان يتعرّف على الأداة.</p></li>\n<li><b>خلّ Claude يفحص جهازك</b><code>افحص أدوات Hojas Studio</code><p>يقول لك وش موجود ووش ناقص (ffmpeg وPython مع Whisper وNode ومكتبة التصدير وكروم، وGit for Windows على ويندوز). وافق على اللي يحتاجه، وهو يثبّته ويتأكد إنه اشتغل.</p></li>\n<li><b>ابدأ أول مقطع</b><code>منتج هذا المقطع لتيك توك: C:\\Users\\you\\Videos\\clip.mp4</code></li>\n</ol>\n<blockquote><b>مهم: ثبّته من Claude Code على جهازك.</b> من الطرفية (اكتب <code>claude</code>)، أو من تطبيق Claude بتبويب <b>Code</b> وجلسة <b>على جهازك</b> (مو سحابة)، وتضغط <b>+</b> ثم <b>Add plugins</b>. صفحة Plugins بموقع claude.ai أو المحادثة العادية ما تشغّله، لأن الأداة تشتغل على جهازك (الفيديو والتفريغ والاستوديو)، وتطلع لك رسالة «This plugin isn't for this environment».</blockquote>\n<h3>طريقة ثانية: سكل بـ git</h3>\n<p>لو تبيها سكل عادي بدل البلقن، الصق هذا السطر في Claude Code:</p>\n<div class=\"code\"><code dir=\"ltr\">Install this skill: git clone https://github.com/rakaga66/hojas-studio ~/.claude/skills/hojas-studio</code></div>\n<p>هذي الطريقة ما تتحدّث لحالها: تحدّثها بنفسك (شوف «التحديث والإزالة» تحت).</p>\n<h3>من الطرفية بنفسك</h3>\n<p>ماك ولينكس:</p><p dir=\"ltr\"><code>git clone https://github.com/rakaga66/hojas-studio ~/.claude/skills/hojas-studio</code></p>\n<p>ويندوز (PowerShell):</p><p dir=\"ltr\"><code>git clone https://github.com/rakaga66/hojas-studio \"$HOME\\.claude\\skills\\hojas-studio\"</code></p>\n<h3>بدون git (الملف المضغوط)</h3>\n<p>الملف المضغوط مو متوفر حالياً للتنزيل من الموقع؛ الطريقة الموصى بها هي البلقن فوق. ولو عندك الملف المضغوط، فك الضغط في <code>Documents</code>، ودبل كلك على <code>install.bat</code> (ماك: <code>bash install.sh</code>). لو طلع تحذير ويندوز اضغط «More info» ثم «Run anyway». لازم تطلع رسالة <code>Hojas Studio skill installed</code>، ولا تنقل المجلد بعدها.</p>\n<blockquote><b>OpenCode؟</b> البلقن لـ Claude Code بس. OpenCode يقرأ مجلد <code>~/.claude/skills</code>، فاستخدم طريقة السكل بـ git فوق. القص والتفريغ والكابشن والاستوديو تشتغل، وزر «نفّذ» يكتشفه لحاله (تجريبي). اللي يحتاج Claude in Chrome (التوليد من حساباتك والنشر) يشتغل مع Claude Code بس.</blockquote>"
+    }
+  ]
+}

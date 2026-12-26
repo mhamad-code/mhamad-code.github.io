@@ -1,0 +1,53 @@
+{
+  "exclude": [],
+  "overrides": {
+    "aura-player": {
+      "type": "app"
+    }
+  },
+  "projects": [
+    {
+      "slug": "hojas-studio",
+      "name": "هوجاس ستوديو",
+      "title": "هوجاس ستوديو",
+      "summary": "أداة مونتاج لمقاطع الكلام للكاميرا مع Claude: قص السكتات، كابشن عربي، كروت شرح، تايم لاين في المتصفح، وتصدير ونشر على تيك توك بموافقتك.",
+      "type": "app",
+      "language": "أداة Claude Code",
+      "repo": "https://github.com/rakaga66/hojas-studio",
+      "images": [
+        { "src": "assets/img/board.jpg", "caption": "السبورة: شرح متحرك يرسمه Claude على كلامك." },
+        { "src": "assets/img/studio.jpg", "caption": "الاستوديو: لوحة السبورة والمعاينة والتايم لاين." }
+      ],
+      "links": [
+        { "label": "دليل PDF", "url": "downloads/hojas-studio-guide.pdf", "download": true }
+      ],
+      "releases": [
+        {
+          "tag": "4.70",
+          "name": "السبورة",
+          "date": "",
+          "notes": "السبورة: شرح متحرك يرسمه Claude على كلامك. النص ينكتب لحظة ما تقوله، والرسم ينرسم، وشخصيات وصور توضحها. التفريغ صار حرفي.",
+          "url": "https://github.com/rakaga66/hojas-studio"
+        }
+      ]
+    },
+    {
+      "slug": "montag",
+      "name": "Montag",
+      "title": "Montag",
+      "summary": "منصة مونتاج بالذكاء الاصطناعي باشتراك شهري: ترفع مقطعك وتجاوب أسئلة بسيطة، ويرجع لك ممنتج بالقص والكابشن العربي والموشن والأصوات، وتعدّل عليه في استوديو بالمتصفح.",
+      "type": "web",
+      "status": "قريباً",
+      "cover": "montag/media/og.jpg",
+      "updatedAt": ""
+    },
+    {
+      "slug": "collective-brain",
+      "name": "العقل الجماعي",
+      "title": "العقل الجماعي",
+      "summary": "يجمع Claude وChatGPT وCursor وأي أداة تدعم MCP على مشروع واحد: مهام وتصاميم وذاكرة مشتركة، والقرار لك.",
+      "type": "web",
+      "updatedAt": ""
+    }
+  ]
+}
